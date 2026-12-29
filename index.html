@@ -276,23 +276,22 @@
           </div>
           <ul class="bullets">
             <li>
-              Co-built and shipped <strong>butchai.online</strong>, where students ask Butch the Cougar
-              about dining hours, academic deadlines, admissions, the Rec Center and campus life. He
-              answers from a knowledge base of <strong>18 categories</strong>, links the official WSU
-              sources, and points to the right office when he isn&rsquo;t sure instead of guessing.
+              Launched <strong>butchai.online</strong>, a public WSU Q&amp;A chatbot, as measured by
+              <strong>303 verified WSU facts</strong> across <strong>18 categories</strong> with the
+              official source linked on every answer, by co-building a TypeScript, React and Express app
+              on PostgreSQL with a two-person team.
             </li>
             <li>
-              Replies are grounded in retrieved facts: keyword retrieval with a confidence score finds
-              the right entries, live answers like &ldquo;open until 9 PM&rdquo; or &ldquo;that deadline
-              passed 3 days ago&rdquo; are worked out in code, and an LLM writes the reply in
-              Butch&rsquo;s voice. If the AI is unavailable, an offline mode answers straight from the
-              knowledge base.
+              Kept hours and deadline answers current rather than guessed, as measured by status
+              computed live in code (&ldquo;open until 9 PM,&rdquo; &ldquo;that deadline passed 3 days
+              ago&rdquo;), by grounding LLM replies in keyword retrieval with a confidence score and
+              adding an offline mode that answers straight from the knowledge base.
             </li>
             <li>
-              Wrote the <strong>security baseline</strong> (origin checks, strict CSP, an AI usage cap,
-              redaction and data retention) and the <strong>campus hub home page</strong>. Every change
-              goes through PR review and CI with Vitest unit tests and Playwright Gherkin end-to-end
-              tests, and merging to main deploys to Railway.
+              Hardened the public site with <strong>5 security controls</strong> (origin checks, strict
+              CSP, an AI usage cap, redaction and data retention) by writing the security baseline, and
+              built the campus hub home page, shipping every change through PR review and CI with Vitest
+              and Playwright Gherkin tests that deploy to Railway on merge.
             </li>
           </ul>
           <div class="card__foot">
@@ -312,22 +311,21 @@
 
         <article class="card">
           <div class="card__head">
-            <p class="card__kicker"><span>Dec 2026 &middot; CPT_S 437</span><span class="card__flag">Team of 4</span></p>
+            <p class="card__kicker"><span>Sep &ndash; Dec 2026 &middot; CPT_S 437</span><span class="card__flag">Team of 4</span></p>
             <h3>Liquid vs. Static Neural Networks in a Maze</h3>
             <p class="card__sub">CfC liquid network vs. RNN and MLP, trained with reinforcement learning</p>
           </div>
           <ul class="bullets">
             <li>
-              Compared a <strong>CfC liquid neural network</strong> with RNN and MLP baselines at an
-              equal budget of about <strong>6,000 parameters</strong>, all trained with our own
-              recurrent PPO. All three completed <strong>81&ndash;88%</strong> of 200 unseen mazes,
-              against 10% for an untrained policy, and the liquid network showed no advantage.
+              Tested whether a <strong>CfC liquid neural network</strong> beats RNN and MLP baselines at
+              an equal budget of about <strong>6,000 parameters</strong>, as measured by
+              <strong>81&ndash;88%</strong> completion on 200 unseen mazes against 10% untrained, by
+              training all three with our own recurrent PPO. The liquid network showed no advantage.
             </li>
             <li>
-              Caught <strong>four silent pipeline bugs</strong> before comparing models, including a
-              library PPO that dropped the recurrent hidden state and a sensor model that missed 55% of
-              walls, by checking ray casting against brute force and confirming replayed policies
-              matched exactly.
+              Protected the validity of the comparison, as measured by <strong>four silent pipeline
+              bugs</strong> caught (including a sensor model that missed 55% of walls), by checking ray
+              casting against brute force and confirming replayed policies matched exactly.
             </li>
           </ul>
           <div class="card__foot">
@@ -792,13 +790,13 @@
             <div class="lead__top">
               <h3>Scholarship Chair, Executive Council</h3>
               <span class="lead__org">Sigma Nu Fraternity</span>
-              <span class="lead__when">Nov 2025 &ndash; Present</span>
+              <span class="lead__when">Nov 2025 &ndash; Nov 2026 &middot; one-year term</span>
             </div>
             <p>
               Raised chapter GPA by <strong>0.5 points across 60+ members</strong> by designing and
               running mandatory study-hour and academic-counseling programs, tracking compliance
               through Excel and Canvas and reporting the metrics to the Interfraternity Council.
-              Sitting on Executive Council means defending those numbers to people who would rather
+              Sitting on Executive Council meant defending those numbers to people who would rather
               the requirement went away.
             </p>
           </div>
