@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kaiden Penney — computer science senior at Washington State University (3.92 GPA, graduating December 2027). Incoming Boeing Simulation Intern for Summer 2027, backend and machine learning projects in Java, Python and Rust, a summer managing enterprise device policy at SanMar, and $18,000 in merit scholarships.">
+  <meta name="description" content="Kaiden Penney — computer science senior at Washington State University (3.92 GPA, graduating December 2027). Incoming Boeing Simulation Intern for Summer 2027, co-creator of Butch AI (butchai.online), backend and machine learning projects, a summer managing enterprise device policy at SanMar, and $18,000 in merit scholarships.">
   <meta name="author" content="Kaiden Penney">
   <meta name="theme-color" content="#08315C">
   <link rel="canonical" href="https://kaidenpenney.github.io/">
@@ -11,7 +11,7 @@
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Kaiden Penney — Software Engineering">
-  <meta property="og:description" content="CS senior at Washington State University and incoming Boeing Simulation Intern for Summer 2027. Java, Python, Rust, machine learning, enterprise device management.">
+  <meta property="og:description" content="CS senior at Washington State University, incoming Boeing Simulation Intern for Summer 2027, and co-creator of Butch AI, a live WSU Q&amp;A chatbot.">
   <meta property="og:url" content="https://kaidenpenney.github.io/">
   <meta property="og:image" content="https://kaidenpenney.github.io/assets/headshot.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -70,10 +70,12 @@
           Washington State University, December 2027
         </p>
         <p class="hero__thesis">
-          I build backend systems and machine learning pipelines in Java, Python and Rust. The part
-          of the work I care about is what happens when something that ran once on one machine has to
-          stay correct for everyone at once. This summer I join <strong>Boeing as a Simulation
-          Intern</strong>. Last summer I spent that question on device policy at enterprise scale,
+          I build backend systems and machine learning pipelines. My biggest project so far is
+          <a href="https://butchai.online" target="_blank" rel="noopener"><strong>Butch AI</strong></a>,
+          a live WSU Q&amp;A chatbot at butchai.online that answers student questions from official
+          sources. The part of the work I care about is what happens when something that ran once on
+          one machine has to stay correct for everyone at once. This summer I join <strong>Boeing as a
+          Simulation Intern</strong>. Last summer I spent that question on device policy at enterprise scale,
           auditing and migrating Group Policy into Microsoft Intune across SanMar&rsquo;s endpoint fleet.
         </p>
 
@@ -83,6 +85,12 @@
               <path d="M12 3v12"></path><path d="m7 11 5 5 5-5"></path><path d="M4 20h16"></path>
             </svg>
             Download resume
+          </a>
+          <a class="btn btn--ghost" href="https://butchai.online" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path>
+            </svg>
+            Try Butch AI
           </a>
           <a class="btn btn--ghost" data-e="bXJwZW5uZXkxMDMwQGdtYWlsLmNvbQ==">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -150,8 +158,10 @@
 
           <p>
             This fall I finished Software Engineering I, Machine Learning, Programming Language
-            Design and Automata with a 4.0, and built a liquid neural network study and a Rust regex
-            engine along the way. This spring I&rsquo;m a teaching assistant for Software Engineering
+            Design and Automata with a 4.0. Along the way my teammate and I shipped
+            <strong>Butch AI</strong>, a live chatbot at butchai.online that answers WSU students&rsquo;
+            questions about dining, deadlines and campus life, and I ran a liquid neural network study
+            in Machine Learning. This spring I&rsquo;m a teaching assistant for Software Engineering
             I, and this summer I join <strong>Boeing as a Simulation Intern</strong>.
           </p>
         </div>
@@ -162,7 +172,7 @@
           <div><dt>Open to</dt><dd>Puget Sound &middot; Seattle area &middot; remote</dd></div>
           <div><dt>Summer 2027</dt><dd>Boeing &mdash; Simulation Intern</dd></div>
           <div><dt>Status</dt><dd>US Citizen &mdash; no sponsorship needed</dd></div>
-          <div><dt>Focus</dt><dd>Backend systems, machine learning, systems at scale</dd></div>
+          <div><dt>Focus</dt><dd>Backend systems, AI applications, machine learning</dd></div>
           <div><dt>Degree</dt><dd>B.S. Computer Science, Mathematics minor</dd></div>
         </dl>
       </div>
@@ -251,12 +261,54 @@
         <p class="shead__eyebrow">Selected work</p>
         <h2>Things I&rsquo;ve built</h2>
         <p>
-          Six projects worth your time. Everything with a public repository is linked &mdash; read
-          the code rather than taking my word for it.
+          Five projects worth your time, starting with the one you can use right now. Everything with
+          a public repository is linked &mdash; read the code rather than taking my word for it.
         </p>
       </div>
 
       <div class="grid-2 stagger">
+
+        <article class="card card--feature">
+          <div class="card__head">
+            <p class="card__kicker"><span>Sep &ndash; Dec 2026 &middot; live at butchai.online</span><span class="card__flag">Team of 2 &middot; full-stack</span></p>
+            <h3>Butch AI</h3>
+            <p class="card__sub">A live WSU Q&amp;A chatbot for current and prospective students</p>
+          </div>
+          <ul class="bullets">
+            <li>
+              Co-built and shipped <strong>butchai.online</strong>, where students ask Butch the Cougar
+              about dining hours, academic deadlines, admissions, the Rec Center and campus life. He
+              answers from a knowledge base of <strong>18 categories</strong>, links the official WSU
+              sources, and points to the right office when he isn&rsquo;t sure instead of guessing.
+            </li>
+            <li>
+              Replies are grounded in retrieved facts: keyword retrieval with a confidence score finds
+              the right entries, live answers like &ldquo;open until 9 PM&rdquo; or &ldquo;that deadline
+              passed 3 days ago&rdquo; are worked out in code, and an LLM writes the reply in
+              Butch&rsquo;s voice. If the AI is unavailable, an offline mode answers straight from the
+              knowledge base.
+            </li>
+            <li>
+              Wrote the <strong>security baseline</strong> (origin checks, strict CSP, an AI usage cap,
+              redaction and data retention) and the <strong>campus hub home page</strong>. Every change
+              goes through PR review and CI with Vitest unit tests and Playwright Gherkin end-to-end
+              tests, and merging to main deploys to Railway.
+            </li>
+          </ul>
+          <div class="card__foot">
+            <div class="tags">
+              <span class="tag">TypeScript</span><span class="tag">React</span>
+              <span class="tag">Node.js</span><span class="tag">Express</span>
+              <span class="tag">PostgreSQL</span><span class="tag">Prisma</span>
+              <span class="tag">LLM</span><span class="tag">Playwright</span>
+              <span class="tag">Railway</span>
+            </div>
+            <a class="srclink" href="https://butchai.online" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 10 14"></path><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg>
+              Try it live
+            </a>
+          </div>
+        </article>
 
         <article class="card">
           <div class="card__head">
@@ -293,34 +345,6 @@
 
         <article class="card">
           <div class="card__head">
-            <p class="card__kicker"><span>Dec 2026 &middot; CPT_S 355</span><span class="card__flag">Team of 3</span></p>
-            <h3>RustyRegex</h3>
-            <p class="card__sub">Derivative-based regex engine and mini-grep in Rust</p>
-          </div>
-          <ul class="bullets">
-            <li>
-              Wrote the <strong>core matching engine</strong> using Brzozowski derivatives: the Regex
-              type, simplifying constructors that keep every pattern in one canonical form, and the
-              nullable, derivative and match functions.
-            </li>
-            <li>
-              Shared derivative subtrees through <strong>Rc reference counting</strong>, which removed
-              the double frees and leaks our earlier C++ version had. Published the types and stubs
-              first so teammates could code in parallel; the project shipped with
-              <strong>42 unit tests</strong>.
-            </li>
-          </ul>
-          <div class="card__foot">
-            <div class="tags">
-              <span class="tag">Rust</span><span class="tag">Regex</span>
-              <span class="tag">Unit testing</span>
-            </div>
-            <span class="srcnote">Coursework &mdash; repo kept private</span>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__head">
             <p class="card__kicker"><span>Jun &ndash; Aug 2025</span><span class="card__flag">Solo &middot; full-stack</span></p>
             <h3>Online Adapting Guesser</h3>
             <p class="card__sub">Spring Boot REST API over a persisted decision tree</p>
@@ -345,37 +369,6 @@
               <span class="tag">Postman</span><span class="tag">JavaScript</span>
             </div>
             <a class="srclink" href="https://github.com/KaidenPenney/question-tree" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path></svg>
-              Source
-            </a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__head">
-            <p class="card__kicker"><span>Sep 2026</span><span class="card__flag">Solo</span></p>
-            <h3>E-Commerce Analytics Dashboard</h3>
-            <p class="card__sub">Notebook refactor &rarr; tested modules &rarr; Streamlit app</p>
-          </div>
-          <ul class="bullets">
-            <li>
-              Refactored a <strong>70-cell exploratory notebook</strong> &mdash; no functions, no
-              markdown, the same merge/groupby logic retyped across a dozen cells and hardcoded to
-              one year &mdash; into three importable modules with one function per business question.
-            </li>
-            <li>
-              Covered every function with <strong>23 pytest unit tests</strong> checked by arithmetic
-              against hand-built DataFrames, then wrapped the modules in a Streamlit dashboard with a
-              year selector and a warning banner for years with too little data to be meaningful.
-            </li>
-          </ul>
-          <div class="card__foot">
-            <div class="tags">
-              <span class="tag">Python</span><span class="tag">pandas</span>
-              <span class="tag">Streamlit</span><span class="tag">pytest</span>
-              <span class="tag">Plotly</span>
-            </div>
-            <a class="srclink" href="https://github.com/KaidenPenney/322-Optional-Assignment" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path></svg>
               Source
             </a>
@@ -721,8 +714,9 @@
           <dd class="tags">
             <span class="tag">Java<span class="lvl">ADVANCED</span></span>
             <span class="tag">Python<span class="lvl">ADVANCED</span></span>
-            <span class="tag">Rust</span>
+            <span class="tag">TypeScript</span>
             <span class="tag">JavaScript</span>
+            <span class="tag">Rust</span>
             <span class="tag">SQL</span>
             <span class="tag">PowerShell</span>
             <span class="tag">HTML/CSS</span>
@@ -731,10 +725,12 @@
         <div>
           <dt>Frameworks &amp; libraries</dt>
           <dd class="tags">
+            <span class="tag">React</span><span class="tag">Node.js</span>
+            <span class="tag">Express</span><span class="tag">Prisma</span>
             <span class="tag">PyTorch</span><span class="tag">scikit-learn</span>
             <span class="tag">Spring Boot</span><span class="tag">REST APIs</span>
             <span class="tag">pandas</span>
-            <span class="tag">NumPy</span><span class="tag">Streamlit</span>
+            <span class="tag">NumPy</span>
           </dd>
         </div>
         <div>
@@ -742,7 +738,7 @@
           <dd class="tags">
             <span class="tag">PostgreSQL</span><span class="tag">MySQL</span>
             <span class="tag">AWS</span><span class="tag">Microsoft Azure</span>
-            <span class="tag">Render</span>
+            <span class="tag">Railway</span><span class="tag">Render</span>
           </dd>
         </div>
         <div>
@@ -750,6 +746,7 @@
           <dd class="tags">
             <span class="tag">Git</span><span class="tag">GitHub</span>
             <span class="tag">Docker</span><span class="tag">Postman</span>
+            <span class="tag">Vitest</span><span class="tag">Playwright</span>
             <span class="tag">pytest</span><span class="tag">JUnit</span>
             <span class="tag">Microsoft Intune</span><span class="tag">Agile / Scrum</span>
             <span class="tag">Reinforcement learning</span>

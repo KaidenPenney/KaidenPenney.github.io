@@ -588,6 +588,8 @@ a:hover { color: var(--accent-ink); }
 .section--sunk .tag { background: var(--surface); }
 
 /* ---------- projects ---------- */
+.card.card--feature { grid-column: 1 / -1; border-top: 3px solid var(--accent); }
+
 .grid-2 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
