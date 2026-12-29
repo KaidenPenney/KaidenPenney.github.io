@@ -530,6 +530,8 @@ a:hover { color: var(--accent-ink); }
   box-shadow: var(--shadow-sm);
 }
 
+.role + .role { margin-top: 18px; }
+
 .role__top {
   display: flex;
   flex-wrap: wrap;
