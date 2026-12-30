@@ -270,7 +270,7 @@
 
         <article class="card card--feature">
           <div class="card__head">
-            <p class="card__kicker"><span>Sep &ndash; Dec 2026 &middot; live at butchai.online</span><span class="card__flag">Team of 2 &middot; full-stack</span></p>
+            <p class="card__kicker"><span>Sep &ndash; Dec 2026 &middot; live at butchai.online</span><span class="card__flag">Team of 2 &middot; I built the back end, data and AI</span></p>
             <h3>Butch AI</h3>
             <p class="card__sub">A live WSU Q&amp;A chatbot for current and prospective students</p>
           </div>
@@ -278,20 +278,25 @@
             <li>
               Launched <strong>butchai.online</strong>, a public WSU Q&amp;A chatbot, as measured by
               <strong>303 verified WSU facts</strong> across <strong>18 categories</strong> with the
-              official source linked on every answer, by co-building a TypeScript, React and Express app
-              on PostgreSQL with a two-person team.
+              official source linked on every answer, by building the back end, data and AI pipeline
+              (Node.js, Express, Prisma, PostgreSQL) while my teammate led the front end and design.
             </li>
             <li>
-              Kept hours and deadline answers current rather than guessed, as measured by status
-              computed live in code (&ldquo;open until 9 PM,&rdquo; &ldquo;that deadline passed 3 days
-              ago&rdquo;), by grounding LLM replies in keyword retrieval with a confidence score and
-              adding an offline mode that answers straight from the knowledge base.
+              Kept answers grounded rather than guessed, as measured by hours and deadlines computed
+              live in code on Pullman time and a <strong>0.6 confidence threshold</strong> before any AI
+              fallback, by building keyword retrieval with synonym and typo matching, DeepSeek replies
+              written only from retrieved facts, and an offline mode that answers with no API key.
             </li>
             <li>
-              Hardened the public site with <strong>5 security controls</strong> (origin checks, strict
-              CSP, an AI usage cap, redaction and data retention) by writing the security baseline, and
-              built the campus hub home page, shipping every change through PR review and CI with Vitest
-              and Playwright Gherkin tests that deploy to Railway on merge.
+              Protected anonymous student chats, as measured by emails, phone numbers and IDs masked
+              before storage or AI calls, <strong>180-day</strong> retention and daily AI-call caps with
+              rate limits, by authoring the security baseline and shipping every change through PR review
+              and CI with Vitest and <strong>10</strong> Playwright Gherkin feature suites.
+            </li>
+            <li>
+              Kept the knowledge base current, as measured by a weekly check that opens GitHub issues for
+              stale facts, broken links and duplicates, while the site meets WCAG 2.1 AA from 320 to
+              1920 px wide.
             </li>
           </ul>
           <div class="card__foot">
@@ -299,7 +304,8 @@
               <span class="tag">TypeScript</span><span class="tag">React</span>
               <span class="tag">Node.js</span><span class="tag">Express</span>
               <span class="tag">PostgreSQL</span><span class="tag">Prisma</span>
-              <span class="tag">LLM</span><span class="tag">Playwright</span>
+              <span class="tag">DeepSeek</span><span class="tag">zod</span>
+              <span class="tag">Playwright</span><span class="tag">WCAG 2.1 AA</span>
               <span class="tag">Railway</span>
             </div>
             <a class="srclink" href="https://butchai.online" target="_blank" rel="noopener">
